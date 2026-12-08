@@ -11,7 +11,7 @@ public class NumberProgram {
     public static int findResult(int[] values) {
         int result = 0;
         for (int value : values) {
-             result += value;
+              result += value;
         }
         return result;
     }

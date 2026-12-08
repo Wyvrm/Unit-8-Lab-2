@@ -4,7 +4,7 @@
 Ryan
 
 ## GitHub Repository Link:
-https://github.com/Wyvrm/unit8_lab2
+[https://github.com/Wyvrm/unit8_lab2](https://github.com/Wyvrm/Unit-8-Lab-2/tree/master)
 
 ## Iteration 1
 
